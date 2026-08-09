@@ -1,0 +1,8 @@
+For Running Task1 :
+python app\task1.py
+
+
+
+
+For Running Task 2 :
+python app\task2.py

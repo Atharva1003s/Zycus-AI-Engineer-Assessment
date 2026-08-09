@@ -1,0 +1,47 @@
+{
+    "T1-01": [
+        {
+            "type": "text",
+            "text": "{\n    \"product\": \"DataBridge Pro\",\n    \"category\": \"Performance Degradation\",\n    \"priority\": \"P2\",\n    \"reason\": \"The customer is experiencing significant performance slowdowns affecting their entire team, impacting productivity but not causing a complete system outage.\",\n    kb_article\": \"DataBridge Pro: Pipeline Throughput Degradation\",\n    \"support_team\": \"Backend Support\",\n    \"draft_response\": \"Dear Customer,\\n\\nThank you for reaching out to Technical Support. We understand that DataBridge Pro is currently running slowly for your team.\\n\\nTo help us resolve this quickly, please check status.yourplatform.com for any active incidents affecting throughput. Additionally, if you are experiencing a high data volume, we recommend narrowing your date ranges, adding filters, reducing the `batch_size`, and enabling the exponential retry policy as outlined in our knowledge base.\\n\\nIf the issue persists, please reply with your current batch size configuration and approximate data volume so our Backend Support team can investigate further.\\n\\nBest regards,\\nTechnical Support Team\"\n}",
+            "extras": {
+                "signature": "EjQKMgERTTIP6srV1+/t52tLqkS7VCyXoUYibBrqc4zwNEcaiV3Zvz0eqV1jVSkcfZchIrgg"
+            }
+        }
+    ],
+    "T1-02": [
+        {
+            "type": "text",
+            "text": "{\n    \"product\": \"SecureVault\",\n    \"category\": \"Authentication / SSO\",\n    \"priority\": \"P2\",\n    \"reason\": \"The issue prevents new users from authenticating via SSO, blocking onboarding and access for a subset of users, while existing users remain unaffected.\",\n    \"kb_article\": \"Troubleshooting: Authentication & SSO - New Users Cannot Authenticate via SSO\",\n    \"support_team\": \"Authentication\",\n    \"draft_response\": \"Hello,\\n\\nThank you for contacting SecureVault Support. I understand that new users are currently unable to authenticate via SSO.\\n\\nBased on your report, this is commonly caused by unmapped IDP groups. Please check the following resolution steps from our knowledge base:\\n\\n1. Ensure that the new user's IDP group has been mapped to a product role by navigating to Settings \\u2192 SSO \\u2192 Group Mapping in SecureVault.\\n2. Verify that your Assertion Consumer Service (ACS) URL is correctly set to https://vault.yourdomain.com/sso/saml/callback.\\n\\nIf you continue to experience issues after verifying the group mappings, please reply with any specific error codes (such as GROUP_NOT_MAPPED or AUDIENCE_MISMATCH) so we can investigate further.\\n\\nBest regards,\\nSecureVault Technical Support\"\n}",
+            "extras": {
+                "signature": "EjQKMgERTTIP42r6l7/fCtcgN7iUtMii7WbYYpDSmE6Lx/jTq/iTGBow7xXONE+Kouw8fFGx"
+            }
+        }
+    ],
+    "T1-03": [
+        {
+            "type": "text",
+            "text": "{\n    \"product\": \"DataBridge Pro\",\n    \"category\": \"Schema Management\",\n    \"priority\": \"P3\",\n    \"reason\": \"The customer mentions missing data in Schema Management, but the ticket body is empty and does not indicate a system outage or complete operational halt, making medium urgency appropriate until further details are provided.\",\n    \"kb_article\": \"Schema Management - Maintains versioned schemas for all data streams in JSON Schema draft-07 format.\",\n    \"support_team\": \"Backend Support\",\n    \"draft_response\": \"Hello,\\n\\nThank you for contacting DataBridge Pro support. We received your urgent request regarding missing data in Schema Management; however, the details of your ticket appear to be missing.\\n\\nCould you please reply with more information, such as error logs, the schema version in question, and the specific data streams affected? Once we have these details, our Backend Support team will investigate this immediately.\\n\\nBest regards,\\nDataBridge Pro Technical Support\"\n}",
+            "extras": {
+                "signature": "EjQKMgERTTIP24GVaketTw2jyoj92lcL3h3VV07wZBJ9CshOvx2i0kvYuTFV1e5J1yE4E59f"
+            }
+        }
+    ],
+    "T1-04": [
+        {
+            "type": "text",
+            "text": "{\n    \"product\": \"SecureVault\",\n    \"category\": \"Billing\",\n    \"priority\": \"P4\",\n    \"reason\": \"The customer is asking a general billing question regarding an invoice, which does not impact system availability, core functionality, or prevent system usage.\",\n    \"kb_article\": \"Invoices & Payment\",\n    \"support_team\": \"Billing\",\n    \"draft_response\": \"Hello,\\n\\nThank you for reaching out to SecureVault support. \\n\\nInvoices are automatically generated on the 1st of each month for monthly subscriptions, or on your annual renewal date. You can easily view and download your invoices by navigating to Settings \\u2192 Billing \\u2192 Invoices within your account.\\n\\nIf you have any specific questions regarding the charges on your invoice or need further assistance, please let us know the details, and our Billing team will be happy to help.\\n\\nBest regards,\\nSecureVault Support Team\"\n}",
+            "extras": {
+                "signature": "EjQKMgERTTIPnk+RvXjmMJUiwsjQG/H5b1xPnBjZHpBn+pN+8XW1bma18xpj0n5qx6r6R0e4"
+            }
+        }
+    ],
+    "T1-05": [
+        {
+            "type": "text",
+            "text": "{\n    \"product\": \"AnalyticsHub\",\n    \"category\": \"Authentication\",\n    \"priority\": \"P3\",\n    \"reason\": \"The issue affects only new users trying to log in via SSO, while existing users are able to log in fine, indicating a configuration issue rather than a total system outage.\",\n    \"kb_article\": \"New Users Cannot Authenticate via SSO\",\n    \"support_team\": \"Authentication\",\n    \"draft_response\": \"Hello,\\n\\nThank you for reaching out to Technical Support. I understand that new users are currently unable to authenticate via SSO on AnalyticsHub.\\n\\nBased on your report, this is commonly caused by the new user's Identity Provider (IDP) group not being mapped to a product role. To resolve this, please follow these steps:\\n\\n1. Log in to AnalyticsHub as an admin.\\n2. Navigate to Settings \\u2192 SSO \\u2192 Group Mapping.\\n3. Verify that the new user's primary IDP group appears in the list with a role assigned.\\n4. If the group is missing, add it and assign the appropriate role.\\n5. Ask the affected user to retry logging in.\\n\\nPlease let us know if you continue to experience issues after completing these steps.\\n\\nBest regards,\\nTechnical Support Team\"\n}",
+            "extras": {
+                "signature": "EjQKMgERTTIPG7u0V+X6qt6DsiWAH/NYjkR93O/lLSAIJEWM6PqjUpfw1U2R+SPirwxh6ivb"
+            }
+        }
+    ]
+}
